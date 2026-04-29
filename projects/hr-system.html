@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HR System — Jibun</title>
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="projects.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="../index.html" class="nav-logo">JBN<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#skills">Skills</a></li>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div class="detail-hero">
+    <a href="../index.html#projects" class="back-link">
+      <span class="arrow">←</span> Back to Projects
+    </a>
+
+    <div class="detail-meta">
+      <span class="detail-type">Tugas Sekolah</span>
+      <span class="detail-year">// 2026</span>
+    </div>
+
+    <h1 class="detail-title">HR <span>System</span></h1>
+    <p class="detail-subtitle">
+      Aplikasi web manajemen data karyawan dan absensi berbasis Laravel.
+      Dibangun sebagai tugas akhir sekolah dengan fokus pada pengelolaan
+      kehadiran karyawan secara terstruktur.
+    </p>
+
+    <div class="detail-actions">
+      <a href="https://github.com/RafifJibun/Tugas-Eloquent-Rafif" target="_blank" class="btn btn-primary">
+        Lihat di GitHub
+      </a>
+      <a href="../index.html#projects" class="btn btn-ghost">← Proyek Lainnya</a>
+    </div>
+
+    <div class="tech-bar">
+      <span class="tech-tag">Laravel</span>
+      <span class="tech-tag">PHP</span>
+      <span class="tech-tag">MySQL</span>
+      <span class="tech-tag">Bootstrap</span>
+      <span class="tech-tag">Blade Template</span>
+      <span class="tech-tag">Eloquent ORM</span>
+    </div>
+  </div>
+
+  <!-- SCREENSHOT -->
+  <div class="screenshot-section">
+    <div class="section-label">
+      <span class="label-num">01</span>
+      <span class="label-text">Tampilan Aplikasi</span>
+    </div>
+
+    <!-- CAROUSEL -->
+    <div class="carousel">
+
+      <!-- Window chrome -->
+      <div class="carousel-titlebar">
+        <span class="carousel-titlebar-label" id="carousel-title">HR SYSTEM — DASHBOARD</span>
+        <div class="screenshot-chrome">
+          <span>_</span><span>□</span><span>✕</span>
+        </div>
+      </div>
+
+      <!-- Slides wrapper -->
+      <div class="carousel-track-wrapper">
+        <div class="carousel-track" id="carousel-track">
+
+          <div class="carousel-slide"
+              data-title="HR SYSTEM — DASHBOARD"
+              data-desc="Halaman utama setelah login.">
+            <img src="images/HR-System/Dashboard Utama.png" alt="Dashboard Utama">
+          </div>
+
+          <div class="carousel-slide"
+              data-title="HR SYSTEM — DASHBOARD ABSENSI"
+              data-desc="Halaman untuk melihat absensi karyawan.">
+            <img src="images/HR-System/Dashboard Absensi.png" alt="Dashboard Absensi">
+          </div>
+
+          <div class="carousel-slide"
+              data-title="HR SYSTEM — PAGE ABSEN PER KARYAWAN"
+              data-desc="Halaman untuk melihat absensi karyawan per individu.">
+            <img src="images/HR-System/Page Absen Per Karyawan.png" alt="Page Absen Per Karyawan">
+          </div>
+
+          <div class="carousel-slide"
+              data-title="HR SYSTEM — PAGE EDIT KARYAWAN"
+              data-desc="Halaman untuk mengedit data karyawan.">
+            <img src="images/HR-System/Page Edit Karyawan.png" alt="Page Edit Karyawan">
+          </div>
+
+          <div class="carousel-slide"
+              data-title="HR SYSTEM — PAGE TAMBAH KARYAWAN"
+              data-desc="Halaman untuk menambahkan karyawan baru.">
+            <img src="images/HR-System/Page Tambah Karyawan.png" alt="Page Tambah Karyawan">
+          </div>
+
+        </div><!-- end carousel-track -->
+      </div><!-- end carousel-track-wrapper -->
+
+      <!-- Tombol prev / next -->
+      <button class="carousel-btn carousel-prev" id="carousel-prev" aria-label="Sebelumnya">←</button>
+      <button class="carousel-btn carousel-next" id="carousel-next" aria-label="Berikutnya">→</button>
+
+    </div><!-- end carousel -->
+
+    <!-- Deskripsi slide + dot indicator -->
+    <div class="carousel-footer">
+      <p class="carousel-desc" id="carousel-desc">Halaman utama setelah login.</p>
+      <div class="carousel-dots" id="carousel-dots">
+        <!-- Dot di-generate otomatis oleh JS -->
+      </div>
+    </div>
+
+  </div><!-- end screenshot-section -->
+
+  <!-- FEATURES -->
+  <div class="features-section">
+    <div class="section-label">
+      <span class="label-num">02</span>
+      <span class="label-text">Fitur Aplikasi</span>
+    </div>
+    <h2 class="section-title">Apa yang Bisa Dilakukan?</h2>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <span class="feature-num">F-01</span>
+        <h3 class="feature-title">Manajemen Karyawan</h3>
+        <p class="feature-desc">
+          Fitur CRUD lengkap untuk data karyawan — tambah, lihat, edit,
+          dan hapus data dengan mudah.
+        </p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-num">F-02</span>
+        <h3 class="feature-title">Pencatatan Absensi</h3>
+        <p class="feature-desc">
+          Rekam kehadiran karyawan dengan status Hadir, Izin, Sakit,
+          atau Alpha untuk setiap harinya.
+        </p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-num">F-03</span>
+        <h3 class="feature-title">Pencarian Data</h3>
+        <p class="feature-desc">
+          Fitur search untuk memudahkan pencarian data karyawan
+          dari jumlah data yang banyak.
+        </p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-num">F-04</span>
+        <h3 class="feature-title">Pagination</h3>
+        <p class="feature-desc">
+          Data ditampilkan per halaman agar lebih rapi dan mudah
+          dinavigasi meskipun datanya banyak.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TECH DETAIL -->
+  <div class="tech-section">
+    <div class="section-label">
+      <span class="label-num">03</span>
+      <span class="label-text">Teknologi</span>
+    </div>
+    <h2 class="section-title">Dibangun Dengan</h2>
+
+    <div class="tech-grid">
+      <div class="tech-card">
+        <span class="tech-card-name">Laravel</span>
+        <p class="tech-card-role">Framework utama — routing, controller, dan struktur aplikasi.</p>
+      </div>
+      <div class="tech-card">
+        <span class="tech-card-name">PHP</span>
+        <p class="tech-card-role">Bahasa pemrograman server-side yang menjadi dasar Laravel.</p>
+      </div>
+      <div class="tech-card">
+        <span class="tech-card-name">MySQL</span>
+        <p class="tech-card-role">Database untuk menyimpan data karyawan dan absensi.</p>
+      </div>
+      <div class="tech-card">
+        <span class="tech-card-name">Eloquent ORM</span>
+        <p class="tech-card-role">Berinteraksi dengan database menggunakan model Laravel tanpa query SQL manual.</p>
+      </div>
+      <div class="tech-card">
+        <span class="tech-card-name">Blade Template</span>
+        <p class="tech-card-role">Template engine Laravel untuk membangun tampilan halaman secara dinamis.</p>
+      </div>
+      <div class="tech-card">
+        <span class="tech-card-name">Bootstrap</span>
+        <p class="tech-card-role">Framework CSS untuk tampilan yang responsif dan rapi.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM CTA -->
+  <div class="detail-cta">
+    <h2>Tertarik melihat kodenya?</h2>
+    <p>Seluruh source code tersedia di GitHub dan terbuka untuk dilihat.</p>
+    <div class="cta-buttons">
+      <a href="https://github.com/RafifJibun/Tugas-Eloquent-Rafif" target="_blank" class="btn btn-primary">
+        Buka Repository GitHub
+      </a>
+      <a href="../index.html#contact" class="btn btn-ghost">Hubungi Saya</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">JBN<span class="dot">.</span></span>
+      <p class="footer-text">Hidup Harus Seru, Kalo Gak Seru Mending Gak Usah Hidup.</p>
+      <p class="footer-copy">© 2026 Rafif Akbar Maliq Firdaus</p>
+    </div>
+  </footer>
+
+  <script>
+    // ===== CAROUSEL =====
+    const track     = document.getElementById('carousel-track');
+    const slides    = Array.from(track.querySelectorAll('.carousel-slide'));
+    const dotsWrap  = document.getElementById('carousel-dots');
+    const titleEl   = document.getElementById('carousel-title');
+    const descEl    = document.getElementById('carousel-desc');
+    const btnPrev   = document.getElementById('carousel-prev');
+    const btnNext   = document.getElementById('carousel-next');
+
+    let current = 0;
+
+    // Bikin dot untuk tiap slide secara otomatis
+    slides.forEach((_, i) => {
+      const dot = document.createElement('div');
+      dot.className = 'screenshot-dot' + (i === 0 ? ' active' : '');
+      dot.addEventListener('click', () => goTo(i));
+      dotsWrap.appendChild(dot);
+    });
+
+    function getDots() {
+      return Array.from(dotsWrap.querySelectorAll('.screenshot-dot'));
+    }
+
+    // Fungsi pindah ke slide tertentu
+    function goTo(index) {
+      current = index;
+
+      // Geser track
+      track.style.transform = `translateX(-${current * 100}%)`;
+
+      // Update judul & deskripsi dari data-attribute slide
+      titleEl.textContent = slides[current].dataset.title;
+      descEl.textContent  = slides[current].dataset.desc;
+
+      // Update dot aktif
+      getDots().forEach((dot, i) => {
+        dot.classList.toggle('active', i === current);
+      });
+
+      // Disable tombol kalau di ujung
+      btnPrev.disabled = current === 0;
+      btnNext.disabled = current === slides.length - 1;
+    }
+
+    // Tombol prev & next
+    btnPrev.addEventListener('click', () => { if (current > 0) goTo(current - 1); });
+    btnNext.addEventListener('click', () => { if (current < slides.length - 1) goTo(current + 1); });
+
+    // Swipe support untuk mobile
+    let touchStartX = 0;
+    track.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; });
+    track.addEventListener('touchend',   e => {
+      const diff = touchStartX - e.changedTouches[0].clientX;
+      if (diff > 50 && current < slides.length - 1) goTo(current + 1);
+      if (diff < -50 && current > 0) goTo(current - 1);
+    });
+
+    // Init
+    goTo(0);
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,378 @@
+/* ============================================
+   PROJECTS.CSS — Khusus halaman detail proyek
+   Dipakai oleh: hr-system.html (dan proyek lainnya nanti)
+   Bergantung pada: ../style.css (harus di-load duluan)
+   ============================================ */
+
+/* ===== BACK BUTTON ===== */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text-dim);
+  text-decoration: none;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  font-family: var(--font-pixel);
+  transition: color 0.2s;
+  margin-bottom: 3rem;
+}
+.back-link:hover { color: var(--text); }
+.back-link .arrow { font-size: 0.9rem; }
+
+/* ===== HERO DETAIL ===== */
+.detail-hero {
+  padding: 8rem 4rem 4rem;
+  border-bottom: 1px solid var(--border);
+}
+.detail-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+.detail-type {
+  font-family: var(--font-pixel);
+  font-size: 0.5rem;
+  letter-spacing: 0.08em;
+  color: var(--green-pale);
+  border: 1px solid var(--green-dim);
+  padding: 0.35rem 0.75rem;
+  background: rgba(52,79,82,0.2);
+}
+.detail-year {
+  font-family: var(--font-pixel);
+  font-size: 0.5rem;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+.detail-title {
+  font-family: var(--font-head);
+  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.25rem;
+}
+.detail-title span { color: var(--red); }
+.detail-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-dim);
+  max-width: 600px;
+  margin-bottom: 2.5rem;
+  line-height: 1.7;
+}
+.detail-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ===== TECH STACK BAR ===== */
+.tech-bar {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-top: 2.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border);
+}
+.tech-tag {
+  font-family: var(--font-pixel);
+  font-size: 0.45rem;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-right-color: rgba(0,0,0,0.4);
+  border-bottom-color: rgba(0,0,0,0.4);
+  padding: 0.4rem 0.8rem;
+  line-height: 1.8;
+}
+
+/* ===== CAROUSEL ===== */
+.carousel {
+  position: relative;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-right-color: rgba(0,0,0,0.5);
+  border-bottom-color: rgba(0,0,0,0.5);
+  box-shadow: 4px 4px 0 rgba(0,0,0,0.5);
+  overflow: hidden;
+}
+.carousel-titlebar {
+  background: var(--red);
+  padding: 0.45rem 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  user-select: none;
+}
+.carousel-titlebar-label {
+  font-family: var(--font-pixel);
+  font-size: 0.45rem;
+  color: rgba(255,255,255,0.9);
+  letter-spacing: 0.08em;
+  transition: opacity 0.2s;
+}
+
+/* Track — ini yang geser kiri-kanan */
+.carousel-track-wrapper {
+  overflow: hidden;
+  width: 100%;
+}
+.carousel-track {
+  display: flex;
+  transition: transform 0.35s ease;
+  will-change: transform;
+  align-items: stretch;
+}
+.carousel-slide {
+  min-width: 100%;
+  flex-shrink: 0;
+  height: 500px;              /* tinggi tetap, semua slide sama */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--bg-2);
+}
+.carousel-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;        /* gambar muat semua, gak dipotong */
+  object-position: center top;
+}
+
+/* Prev / Next button */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(20,20,20,0.85);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: var(--text);
+  font-size: 1rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.carousel-btn:hover   { background: var(--red); border-color: var(--red); }
+.carousel-btn:disabled { opacity: 0.25; cursor: default; pointer-events: none; }
+.carousel-prev { left: 0.75rem; }
+.carousel-next { right: 0.75rem; }
+
+/* Footer: deskripsi + dots */
+.carousel-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.carousel-desc {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  transition: opacity 0.2s;
+  flex: 1;
+}
+.carousel-dots {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+/* ===== SCREENSHOT ===== */
+.screenshot-section {
+  padding: 5rem 4rem;
+  border-bottom: 1px solid var(--border);
+}
+.screenshot-window {
+  border: 1px solid rgba(255,255,255,0.12);
+  border-right-color: rgba(0,0,0,0.5);
+  border-bottom-color: rgba(0,0,0,0.5);
+  box-shadow: 4px 4px 0 rgba(0,0,0,0.5);
+  overflow: hidden;
+}
+.screenshot-titlebar {
+  background: var(--red);
+  padding: 0.45rem 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.screenshot-titlebar-label {
+  font-family: var(--font-pixel);
+  font-size: 0.45rem;
+  color: rgba(255,255,255,0.85);
+  letter-spacing: 0.08em;
+}
+.screenshot-chrome {
+  display: flex;
+  gap: 5px;
+}
+.screenshot-chrome span {
+  width: 11px;
+  height: 11px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: var(--red-dim);
+  font-family: var(--font-pixel);
+  font-size: 0.35rem;
+  color: rgba(255,255,255,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.screenshot-placeholder {
+  background: var(--bg-2);
+  aspect-ratio: 16/9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: var(--text-muted);
+}
+.placeholder-icon {
+  font-family: var(--font-pixel);
+  font-size: 1.5rem;
+  color: var(--border);
+}
+.placeholder-text {
+  font-family: var(--font-pixel);
+  font-size: 0.5rem;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  text-align: center;
+  line-height: 2;
+}
+.placeholder-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-family: var(--font-body);
+}
+.screenshot-nav {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+.screenshot-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--border);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.screenshot-dot.active { background: var(--red); }
+
+/* ===== FEATURES ===== */
+.features-section {
+  padding: 5rem 4rem;
+  border-bottom: 1px solid var(--border);
+}
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+.feature-card {
+  background: var(--bg-2);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-right-color: rgba(0,0,0,0.4);
+  border-bottom-color: rgba(0,0,0,0.4);
+  padding: 1.5rem;
+  box-shadow: 2px 2px 0 rgba(0,0,0,0.3);
+  transition: border-color 0.2s;
+}
+.feature-card:hover { border-color: var(--border-red); }
+.feature-num {
+  font-family: var(--font-pixel);
+  font-size: 0.5rem;
+  color: var(--red);
+  letter-spacing: 0.08em;
+  margin-bottom: 1rem;
+  display: block;
+}
+.feature-title {
+  font-family: var(--font-head);
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+.feature-desc {
+  font-size: 0.875rem;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+/* ===== TECH DETAIL ===== */
+.tech-section {
+  padding: 5rem 4rem;
+  border-bottom: 1px solid var(--border);
+}
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+.tech-card {
+  background: var(--bg-2);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-right-color: rgba(0,0,0,0.4);
+  border-bottom-color: rgba(0,0,0,0.4);
+  padding: 1.5rem;
+  box-shadow: 2px 2px 0 rgba(0,0,0,0.3);
+}
+.tech-card-name {
+  font-family: var(--font-pixel);
+  font-size: 0.6rem;
+  color: var(--red);
+  letter-spacing: 0.06em;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+.tech-card-role {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}
+
+/* ===== CTA BOTTOM ===== */
+.detail-cta {
+  padding: 5rem 4rem;
+  text-align: center;
+}
+.detail-cta h2 {
+  font-family: var(--font-head);
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+.detail-cta p {
+  color: var(--text-dim);
+  margin-bottom: 2.5rem;
+  font-size: 1rem;
+}
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .detail-hero,
+  .screenshot-section,
+  .features-section,
+  .tech-section,
+  .detail-cta { padding: 4rem 2rem; }
+}
